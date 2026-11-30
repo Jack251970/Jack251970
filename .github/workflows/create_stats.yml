@@ -56,7 +56,7 @@ jobs:
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Generate dark trophy card
-        uses: soulteary/github-profile-trophy-action@v1.3.0
+        uses: soulteary/github-profile-trophy-action@v1.3.1
         with:
           options: username=${{ github.repository_owner }}&row=3&column=5&theme=onedark
           path: profile/trophy_dark.svg
@@ -64,7 +64,7 @@ jobs:
           token: ${{ secrets.PROFILE_STATS_TOKEN }}
 
       - name: Generate light trophy card
-        uses: soulteary/github-profile-trophy-action@v1.3.0
+        uses: soulteary/github-profile-trophy-action@v1.3.1
         with:
           options: username=${{ github.repository_owner }}&row=3&column=5&theme=default
           path: profile/trophy_light.svg
