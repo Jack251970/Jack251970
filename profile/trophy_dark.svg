@@ -408,7 +408,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         width: 0px;
       }
       to {
-        width: 30.03px;
+        width: 30.09px;
       }
     }
     #Stars-rank-progress{
@@ -518,7 +518,7 @@ Created by potrace 1.15, written by Peter Selinger 2001-2017
         width: 0px;
       }
       to {
-        width: 77.36px;
+        width: 77.80px;
       }
     }
     #Commits-rank-progress{
