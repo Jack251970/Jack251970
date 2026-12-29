@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Jack Ye&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 1195, Total Commits  (last year) : 1065, Total PRs: 559, Total Issues: 273, Contributed to (last year): 29</desc>
+        <desc id="descId">Total Stars Earned: 1198, Total Commits  (last year) : 1065, Total PRs: 559, Total Issues: 273, Contributed to (last year): 29</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 9.540324681946752;
+        stroke-dashoffset: 9.532236965301713;
       }
     }
   
